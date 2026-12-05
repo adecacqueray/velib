@@ -13,7 +13,7 @@ Variables are stored as uint8 for compact storage.
 The data file is attached to the [GitHub release](https://github.com/adecacqueray/velib/releases). Run following script from the terminal to download it:
 
 ```bash
-curl -L -o velibstocks_20232024.nc https://github.com/adecacqueray/velib/releases/download/v1.0/velibstocks_20232024.nc
+curl -L -o data/velibstocks_20232024.nc https://github.com/adecacqueray/velib/releases/download/v1.0/velibstocks_20232024.nc
 ```
 
 ⚠️ The dataset is not publicly released yet, pending confirmation from Smovengo. It will be available very soon.
@@ -27,7 +27,7 @@ Quick start:
 
 # ==== load =========
 import xarray as xr
-data = xr.open_dataset("velibstocks_20232024.nc")
+data = xr.open_dataset("data/velibstocks_20232024.nc")
 
 # ==== overview =====
 data  # nice pandas-like display
