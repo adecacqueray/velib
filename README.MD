@@ -10,9 +10,15 @@ Variables are stored as uint8 for compact storage.
   <img src="viz/velib_june_comparison.webp" alt="Vélib' stocks: mechanical bikes, e-bikes and docks in June" width="700">
 </p>
 
-The data file is attached to the [GitHub release](https://github.com/adecacqueray/velib/releases) and fetched by `load_data.py`.
+The data file is attached to the [GitHub release](https://github.com/adecacqueray/velib/releases). Run following script from the terminal to download it:
+
+```bash
+curl -L -o velibstocks_20232024.nc https://github.com/adecacqueray/velib/releases/download/v1.0/velibstocks_20232024.nc
+```
 
 ⚠️ The dataset is not publicly released yet, pending confirmation from Smovengo. It will be available very soon.
+
+Quick start: 
 
 ```python
 # ==== install ======
@@ -20,19 +26,12 @@ The data file is attached to the [GitHub release](https://github.com/adecacquera
 %pip install xarray netcdf4
 
 # ==== load =========
-# downloads data/velibstocks_20232024.nc on first call
-from load_data import load
-data = load()
+import xarray as xr
+data = xr.open_dataset("velibstocks_20232024.nc")
 
 # ==== overview =====
 data  # nice pandas-like display
 # print(data)  # overview as a string
-```
-
-To only download the file, run `python load_data.py`, or:
-
-```bash
-curl -L -o data/velibstocks_20232024.nc https://github.com/adecacqueray/velib/releases/download/v1.0/velibstocks_20232024.nc
 ```
 
 Included, at an hourly frequency:
