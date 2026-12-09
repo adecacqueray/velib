@@ -71,7 +71,7 @@ Ximage = X.reshape(37, 42, *X.shape[1:])  # (37, 42, time, stock)
 The file also holds a `city` group with Paris geometry, to draw maps of Paris:
 ```python
 import xarray as xr
-xr.open_dataset("velib_20232024.nc", group="city")
+city = xr.open_dataset("velib_20232024.nc", group="city")
 ```
 - `seine` `(seine_bank, seine_node, lonlat)`: left and right banks of the Seine, as polylines
 - `arrondissements` `(arrondissement, arrondissement_node, lonlat)`: boundaries of the 20 arrondissements, as polygons
