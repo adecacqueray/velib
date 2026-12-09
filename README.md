@@ -52,9 +52,9 @@ Included, at an hourly frequency:
 
 ## Station order, grid layout
 
-The station order is not arbitrary: the 1,554 entries of the `station` dimension follow a
+The station order is not arbitrary: the 1,554 entries of the station dimension follow a
 **37 × 42 grid layout** (row-major) which is spatially coherent so that neighbours in the
-grid are close in space. Any `(station, ...)` array can be reshaped into an image-like tensor,
+grid are close in space. Any (station, ...) array can be reshaped into an image-like tensor,
 ready for heatmaps, machine learning etc. :
 
 ```python
