@@ -69,19 +69,19 @@ The file also holds a `city` group with Paris geometry, to draw maps of Paris:
 import xarray as xr
 city = xr.open_dataset("velib_20232024.nc", group="city")
 ```
-- `seine` `(seine_bank, seine_node, lonlat)`: left and right banks of the Seine, as polylines
-- `arrondissements` `(arrondissement, arrondissement_node, lonlat)`: boundaries of the 20 arrondissements, as polygons
+- `seine` (seine_bank, seine_node, lonlat): left and right banks of the Seine, as polylines
+- `arrondissements` (arrondissement, arrondissement_node, lonlat): boundaries of the 20 arrondissements, as polygons
 
 ## Glossary
 
-- `stocks` `(station, time, stock)`:
+- `stocks` (station, time, stock):
   - `mechanical` / `electric`: available mechanical bikes / e-bikes
   - `unavailable`: bikes docked but not available (maintenance, battery, etc.)
   - `free_docks`: free docking points
-- `flows` `(station, time, flow)`: `arrivals` / `departures`, bikes returned to / taken from the station between t and t + 1h
-- `is_operational` `(station, time)`: whether the station is operational
-- `station_features` `(station, station_feature)`: `capacity`, `latitude`, `longitude`, `altitude`, `arrondissement`, `seine_bank`, `is_padding`
-- `time_features` `(time, time_feature)`:
+- `flows` (station, time, flow): `arrivals` / `departures`, bikes returned to / taken from the station between t and t + 1h
+- `is_operational` (station, time): whether the station is operational
+- `station_features` (station, station_feature): `capacity`, `latitude`, `longitude`, `altitude`, `arrondissement`, `seine_bank`, `is_padding`
+- `time_features` (time, time_feature):
   - `school_holiday`, `public_holiday`: 1 if the hour falls in a school holiday / on a public holiday
   - Météo-France hourly weather: `TX` max temp °C, `U` humidity %, `HUN` time of the minimum humidity (hhmm), `DRR1` rain duration min, `FXI` max gust m/s, `GLO` solar radiation J/cm², `INS` sunshine min, `PSTAT` pressure hPa
 
