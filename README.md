@@ -31,10 +31,6 @@ import xarray as xr
 
 data = xr.open_dataset("velib_20232024.nc")
 print(data)
-
-# Paris geometry (Seine banks & arrondissements), stored in the "city" group
-city = xr.open_dataset("velib_20232024.nc", group="city")
-print(city)
 ```
 
 Interactive visualisation (requires numpy, matplotlib):
