@@ -78,7 +78,7 @@ city = xr.open_dataset("velib_20232024.nc", group="city")
   - `mechanical` / `electric`: available mechanical bikes / e-bikes
   - `unavailable`: bikes docked but not available (maintenance, battery, etc.)
   - `free_docks`: free docking points
-- `flows` `(station, time, flow)`: `arrivals` / `departures`, bikes returned to / taken from the station between `t` and `t + 1h`
+- `flows` `(station, time, flow)`: `arrivals` / `departures`, bikes returned to / taken from the station between t and t + 1h
 - `is_operational` `(station, time)`: whether the station is operational
 - `station_features` `(station, station_feature)`: `capacity`, `latitude`, `longitude`, `altitude`, `arrondissement`, `seine_bank`, `is_padding`
 - `time_features` `(time, time_feature)`:
