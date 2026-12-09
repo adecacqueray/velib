@@ -37,6 +37,12 @@ city = xr.open_dataset("velib_20232024.nc", group="city")
 print(city)
 ```
 
+Interactive visualisation (requires numpy, matplotlib):
+
+```bash
+python3 -m draw_animated_map
+```
+
 Included, at an hourly frequency:
 - stocks: mechanical and electric bikes, unavailable bikes, free docks
 - flows: bikes in and out per hour
