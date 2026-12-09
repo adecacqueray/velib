@@ -69,8 +69,8 @@ The file also holds a `city` group with Paris geometry, to draw maps of Paris:
 import xarray as xr
 city = xr.open_dataset("velib_20232024.nc", group="city")
 ```
-- `seine` (seine_bank, seine_node, lonlat): left and right banks of the Seine, as polylines
-- `arrondissements` (arrondissement, arrondissement_node, lonlat): boundaries of the 20 arrondissements, as polygons
+- seine (seine_bank, seine_node, lonlat): left and right banks of the Seine, as polylines
+- arrondissements (arrondissement, arrondissement_node, lonlat): boundaries of the 20 arrondissements, as polygons
 
 ## Glossary
 
