@@ -64,7 +64,7 @@ Ximage = X.reshape(37, 42, *X.shape[1:])  # (37, 42, time, stock)
 
 ## Geography, city group
 
-The file also holds a city group containing baisc geographic elements, to draw maps of Paris:
+The file also holds a city group containing basic elements of geography elements, to draw maps of Paris:
 ```python
 import xarray as xr
 city = xr.open_dataset("velib_20232024.nc", group="city")
