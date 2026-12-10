@@ -1,4 +1,4 @@
-# Vélib' Paris bike-sharing system dataset (2023-2024, hourly)
+# Vélib' bike-sharing system dataset (2023-2024, hourly)
 
 Clean, preprocessed hourly stock data for the ~1,500 stations of the Vélib' Métropole
 bike-sharing system in Paris, covering the full 2023-2024 period.
